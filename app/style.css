@@ -4,3 +4,5 @@
 @media(max-width:365px){.booking form{grid-template-columns:1fr}.hero .actions{align-items:flex-start;flex-direction:column}.brand{font-size:25px}.top{gap:12px;font-size:8px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
 @media(max-width:420px){.cards{grid-template-columns:minmax(0,1fr)}.features article,.steps li,.packages article{padding:18px 10px;min-width:0}.features h3,.steps h3,.packages h3{overflow-wrap:anywhere}.split>*{min-width:0}.hero h1{overflow-wrap:break-word}}
+
+.couples-total{font:12px Inter,Arial,sans-serif;display:block;color:#665951}
