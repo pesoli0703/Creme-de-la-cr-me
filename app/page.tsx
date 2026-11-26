@@ -1,0 +1,3 @@
+import Spa from './spa';
+import {site} from './layout';
+export default function Page(){const schema={'@context':'https://schema.org','@type':'DaySpa',name:'Crème de la Crème – The Mobile Spa',telephone:'+2348100288256',url:site,areaServed:{'@type':'City',name:'Lagos'},openingHours:'Mo-Su 08:00-22:00'};return <><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema).replace(/</g,'\\u003c')}}/><Spa prices={process.env.APPROVED_PRICES==='true'||process.env.VERCEL_ENV!=='production'} coverage={process.env.APPROVED_COVERAGE==='true'||process.env.VERCEL_ENV!=='production'} google={process.env.GOOGLE_BUSINESS_URL}/></>}
